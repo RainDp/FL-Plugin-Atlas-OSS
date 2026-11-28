@@ -7,7 +7,7 @@ namespace {
 using Plugin=clap_plugin_t;
 const char* const features[]={CLAP_PLUGIN_FEATURE_AUDIO_EFFECT,CLAP_PLUGIN_FEATURE_UTILITY,nullptr};
 const clap_plugin_descriptor_t descriptor={CLAP_VERSION,"org.flpluginatlas.catalog","FL Plugin Atlas",
-    "FL Plugin Atlas","","","","0.1.0","按厂商和制作用途管理 FL Studio 插件",features};
+    "FL Plugin Atlas","","","","1.0.0","按厂商和制作用途管理 FL Studio 插件",features};
 struct Instance { Plugin api{}; Panel panel; };
 Panel& panel(const Plugin* p) {return static_cast<Instance*>(p->plugin_data)->panel;}
 bool supported(const Plugin*,const char* api,bool floating) {

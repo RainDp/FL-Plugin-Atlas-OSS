@@ -1,4 +1,4 @@
-FL Plugin Atlas 0.1.0
+FL Plugin Atlas 1.0.0
 Windows 10 / 11 x64 · FL Studio CLAP 插件
 
 安装与打开
@@ -29,5 +29,5 @@ atlas.exe、文档和卸载程序安装在安装向导选择的目录。
 分类数据与图片缓存可继续用于重新安装。
 
 项目与反馈
-https://github.com/RainDp/FL-Plugin-Atlas
-https://github.com/RainDp/FL-Plugin-Atlas/issues
+https://github.com/RainDp/FL-Plugin-Atlas-OSS
+https://github.com/RainDp/FL-Plugin-Atlas-OSS/issues

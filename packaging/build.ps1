@@ -27,7 +27,7 @@ if (-not $IsccPath) {
 & $IsccPath "/DBuildDir=$BuildDir" (Join-Path $PSScriptRoot 'FLPluginAtlas.iss')
 if ($LASTEXITCODE) { throw "Installer compilation failed: $LASTEXITCODE" }
 $output = Join-Path $projectRoot 'build/installer'
-$installer = Join-Path $output 'FL-Plugin-Atlas-0.1.0-Windows-x64-Setup.exe'
+$installer = Join-Path $output 'FL-Plugin-Atlas-1.0.0-Windows-x64-Setup.exe'
 $hash = (Get-FileHash -LiteralPath $installer -Algorithm SHA256).Hash.ToLowerInvariant()
 "$hash  $([IO.Path]::GetFileName($installer))" | Set-Content -LiteralPath (Join-Path $output 'SHA256SUMS.txt') -Encoding ascii
 Get-Item -LiteralPath $installer

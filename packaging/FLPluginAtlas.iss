@@ -1,4 +1,4 @@
-#define AppVersion "0.1.0"
+#define AppVersion "1.0.0"
 #define ProjectRoot AddBackslash(SourcePath) + ".."
 #ifndef BuildDir
   #define BuildDir ProjectRoot + "\build\release"
@@ -9,9 +9,9 @@ AppId={{2DA33C55-74C9-439F-836A-2CFCAD1B413A}
 AppName=FL Plugin Atlas
 AppVersion={#AppVersion}
 AppPublisher=RainDp
-AppPublisherURL=https://github.com/RainDp/FL-Plugin-Atlas
-AppSupportURL=https://github.com/RainDp/FL-Plugin-Atlas/issues
-AppUpdatesURL=https://github.com/RainDp/FL-Plugin-Atlas/releases
+AppPublisherURL=https://github.com/RainDp/FL-Plugin-Atlas-OSS
+AppSupportURL=https://github.com/RainDp/FL-Plugin-Atlas-OSS/issues
+AppUpdatesURL=https://github.com/RainDp/FL-Plugin-Atlas-OSS/releases
 DefaultDirName={autopf}\FL Plugin Atlas
 DefaultGroupName=FL Plugin Atlas
 DisableProgramGroupPage=yes
@@ -41,7 +41,7 @@ Source: "{#ProjectRoot}\packaging\licenses\*.txt"; DestDir: "{app}\licenses"; Fl
 
 [Icons]
 Name: "{group}\使用说明"; Filename: "{app}\使用说明.txt"
-Name: "{group}\项目主页"; Filename: "https://github.com/RainDp/FL-Plugin-Atlas"
+Name: "{group}\项目主页"; Filename: "https://github.com/RainDp/FL-Plugin-Atlas-OSS"
 Name: "{group}\卸载 FL Plugin Atlas"; Filename: "{uninstallexe}"
 
 [Run]

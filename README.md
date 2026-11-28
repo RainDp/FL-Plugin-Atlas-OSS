@@ -2,7 +2,7 @@
 
 面向 Windows 版 FL Studio 的插件分类管理器。按厂商、用途和关键词查找本地插件，查看产品预览，并将选中的预设添加到 Channel Rack 或 Mixer。
 
-[下载 Windows 安装包](https://github.com/RainDp/FL-Plugin-Atlas/releases/latest) · [报告问题](https://github.com/RainDp/FL-Plugin-Atlas/issues)
+[下载 Windows 安装包](https://github.com/RainDp/FL-Plugin-Atlas-OSS/releases/latest) · [报告问题](https://github.com/RainDp/FL-Plugin-Atlas-OSS/issues)
 
 ![FL Plugin Atlas 界面](docs/screenshot.png)
 
@@ -10,7 +10,7 @@
 
 适用于 Windows 10 / 11 x64，以及支持 CLAP 的 FL Studio。主版本已在 FL Studio 2026 中验证。
 
-1. 从 [Releases](https://github.com/RainDp/FL-Plugin-Atlas/releases) 下载 `FL-Plugin-Atlas-0.1.0-Windows-x64-Setup.exe`。
+1. 从 [Releases](https://github.com/RainDp/FL-Plugin-Atlas-OSS/releases) 下载 `FL-Plugin-Atlas-1.0.0-Windows-x64-Setup.exe`。
 2. 关闭 FL Studio，运行安装包，并允许 Windows 的管理员确认。
 3. 打开 FL Studio，在 **Options → Manage plugins** 中运行 **Find installed plugins**。
 4. 在 Mixer 空效果插槽中选择 **More plugins → FL Plugin Atlas**。
@@ -21,7 +21,7 @@
 发布包提供 `SHA256SUMS.txt`。当前安装包为未签名构建。可在 PowerShell 中计算下载文件的 SHA-256，并与校验文件比对。
 
 ```powershell
-Get-FileHash .\FL-Plugin-Atlas-0.1.0-Windows-x64-Setup.exe -Algorithm SHA256
+Get-FileHash .\FL-Plugin-Atlas-1.0.0-Windows-x64-Setup.exe -Algorithm SHA256
 ```
 
 ## 浏览和分类
